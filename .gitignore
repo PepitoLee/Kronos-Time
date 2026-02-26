@@ -1,0 +1,27 @@
+node_modules
+dist
+*.local
+.env
+.env.*
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug
+*.log
+
+# Temp files
+*.jpg
+*.png
+*.jpeg
+
+# Face recognition models (download with: npm run setup)
+public/models/*.bin
+public/models/*.json
